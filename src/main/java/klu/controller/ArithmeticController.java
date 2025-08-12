@@ -13,12 +13,12 @@ public class ArithmeticController {
 
 	@GetMapping("/add/{a}/{b}")
 	public String add(@PathVariable int a, @PathVariable int b) {
-	    return "Addition = " + (a + b);
+	    return "" + (a + b);
 	}
 
 	@GetMapping("/sub/{a}/{b}")
 	public String sub(@PathVariable int a, @PathVariable int b) {
-	    return "Sub = " + (a - b);
+	    return "" + (a - b);
 	}
 
     }
